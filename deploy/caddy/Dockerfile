@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 # Builds the PWA and serves it from Caddy, which also proxies /api to the API.
 
-FROM node:26.13.1-trixie-slim AS build
+FROM node:26.14.0-trixie-slim AS build
 ENV NPM_CONFIG_UPDATE_NOTIFIER=false NPM_CONFIG_FUND=false
 WORKDIR /app
 COPY package.json package-lock.json ./
