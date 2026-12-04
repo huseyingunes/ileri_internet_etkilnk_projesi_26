@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 # One image, two entry points: HTTP API (default) and worker (dist/worker.js).
 
-FROM node:26.13.1-trixie-slim AS base
+FROM node:26.14.0-trixie-slim AS base
 ENV NPM_CONFIG_UPDATE_NOTIFIER=false NPM_CONFIG_FUND=false
 WORKDIR /app
 
